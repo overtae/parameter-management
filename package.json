@@ -33,7 +33,7 @@
     "create-vite": "9.4.0",
     "electron": "45.5.0",
     "electron-builder": "26.18.0",
-    "glob": "14.0.6",
+    "glob": "14.0.7",
     "lucide-react": "^1.84.0",
     "playwright": "^1.65.1"
   },
