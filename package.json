@@ -29,7 +29,7 @@
   "devDependencies": {
     "@npmcli/map-workspaces": "6.0.1",
     "@playwright/test": "1.65.2",
-    "@types/node": "26.6.11",
+    "@types/node": "26.6.12",
     "create-vite": "9.4.0",
     "electron": "45.7.0",
     "electron-builder": "26.18.0",
